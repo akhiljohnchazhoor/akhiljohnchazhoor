@@ -25,10 +25,3 @@
   * Architected a custom memory Pager with state-tracking "dirty page" flags to drastically optimize disk I/O, executing expensive raw system writes only on explicitly mutated data blocks.
   * Developed a custom Write-Ahead Log (WAL) system utilizing low-level POSIX file I/O (`fsync`) to guarantee crash resilience, silently reconstructing and replaying lost memory states upon sudden power failures.
   * Engineered complex pointer arithmetic and manual memory block shifting (`memcpy`) to natively parse and execute in-place `INSERT`, `UPDATE`, `SELECT`, and `DELETE` commands.
-
-* **[Backend Engineering] - Nexus Utility Bot**
-  * Engineered a modular Discord utility application using Node.js and Discord.js, architecting a dynamic command handler and event-driven architecture.
-
-* **[Low-Level Architecture] - C Data Structures Library**
-  * Developed a collection of manually implemented, memory-optimized data structures in C.
-  * Engineered custom logic for behaviour of algorithms such as searching, sorting, linked list, stacks, queues, heap, hashing and dictionaries.
